@@ -1,0 +1,12 @@
+# Generated encryption and certificate artifacts can contain secrets or personal data
+*.pem
+*.hex
+*.enc
+*.dec
+*.sha256
+
+# Local runtime and editor files
+.env
+.idea/
+.vscode/
+*.log

@@ -1,0 +1,2 @@
+Sample input for the encryption and integrity exercise.
+This sample contains no identifying information.
