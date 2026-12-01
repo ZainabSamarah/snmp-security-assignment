@@ -9,8 +9,7 @@ $names = [
     3 => "sysUpTime",
     4 => "sysContact",
     5 => "sysName",
-    6 => "sysLocation",
-    7 => "sysServices"
+    6 => "sysLocation"
 ];
 
 $message = "";

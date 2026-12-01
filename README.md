@@ -4,7 +4,7 @@ A PHP SNMP manager and Windows OpenSSL command-line lab, completed for a Compute
 
 ## Features
 
-- Reads the SNMPv2c System Group values from a configurable agent.
+- Reads the SNMPv2c System Group values from a configurable agent, omitting sysServices as requested in the assignment.
 - Offers updates only for sysContact, sysName, and sysLocation.
 - Displays TCP scalar statistics and skips the TCP connection table.
 - Generates a 2048-bit RSA private key, self-signed certificate, and extracted public key.
@@ -28,7 +28,7 @@ Open a terminal in Part2_Security.
 
 ### Generate a certificate and keys
 
-Run gen_cpp.bat YourName and enter your own name, registration number, university, department/branch, and country code when prompted. The script creates:
+Run gen_cpp.bat YourName and enter your own name, father/surname, registration number, university, department/branch, and country code when prompted. The script uses the registration number and father/surname in the organization field. It creates:
 
 - YourNamePrivateKey.pem
 - YourNameCertificate.pem
